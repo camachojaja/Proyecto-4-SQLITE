@@ -1,0 +1,6 @@
+.venv/
+__pycache__/
+*.pyc
+nodos.db-journal
+nodos.db-wal
+nodos.db-shm

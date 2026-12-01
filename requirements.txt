@@ -1,0 +1,2 @@
+streamlit==1.40.2  # Interfaz web interactiva.
+pandas==2.2.3  # Tablas de nodos y conexiones.
